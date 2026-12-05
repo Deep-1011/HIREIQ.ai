@@ -6,10 +6,12 @@ import request from 'supertest';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 
 process.env.NODE_ENV = 'test';
+process.env.QUEUE_DRIVER = 'memory';
 process.env.UPLOAD_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'hireiq-uploads-'));
 
 const { createApp } = await import('../src/app.js');
 const { User } = await import('../src/models/User.js');
+const { memoryJobs } = await import('../src/queue.js');
 
 const pdf = (text) => Buffer.from(`%PDF-1.4\n% ${text}\n%%EOF\n`);
 
@@ -64,6 +66,7 @@ test('login → create job → upload 5 resumes', async () => {
   expect(upload.status).toBe(201);
   expect(upload.body.candidates).toHaveLength(5);
   expect(upload.body.candidates[0].status).toBe('uploaded');
+  expect(memoryJobs).toEqual(expect.arrayContaining(upload.body.candidates.map((c) => c._id)));
 
   const list = await request(app).get(`/api/jobs/${jobId}/candidates`).set(auth);
   expect(list.body.candidates).toHaveLength(5);

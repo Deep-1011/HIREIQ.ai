@@ -1,0 +1,189 @@
+[
+  {
+    "question": "Who has Kafka and 3+ years of Node.js experience?",
+    "expected_names": [
+      "Aarav Sharma",
+      "Ananya Nair"
+    ]
+  },
+  {
+    "question": "Which candidates know LangGraph?",
+    "expected_names": [
+      "Karan Bose",
+      "Sara Khan",
+      "Dev Pillai",
+      "Zoya Chopra"
+    ]
+  },
+  {
+    "question": "Who has worked with Kubernetes?",
+    "expected_names": [
+      "Rohan Kapoor",
+      "Nisha Agarwal",
+      "Rahul Bhat",
+      "Sneha Mishra",
+      "Ishaan Saxena"
+    ]
+  },
+  {
+    "question": "Which candidates have built RAG systems?",
+    "expected_names": [
+      "Priya Reddy",
+      "Neha Joshi",
+      "Karan Bose",
+      "Sara Khan",
+      "Dev Pillai",
+      "Tara Menon",
+      "Nikhil Verma",
+      "Zoya Chopra"
+    ]
+  },
+  {
+    "question": "Who knows both React and TypeScript?",
+    "expected_names": [
+      "Aditya Patel",
+      "Riya Sen",
+      "Manav Malhotra",
+      "Leela Ghosh",
+      "Omar Shah"
+    ]
+  },
+  {
+    "question": "Which candidates have Spark and Airflow experience?",
+    "expected_names": [
+      "Fatima Ali",
+      "Jay Kumar",
+      "Kavya Banerjee",
+      "Yash Desai"
+    ]
+  },
+  {
+    "question": "Who has Spring Boot experience?",
+    "expected_names": [
+      "Nisha Agarwal",
+      "Rahul Bhat",
+      "Sneha Mishra",
+      "Ishaan Saxena"
+    ]
+  },
+  {
+    "question": "Which candidates use Redis?",
+    "expected_names": [
+      "Rohan Kapoor",
+      "Vikram Gupta",
+      "Neha Joshi",
+      "Karan Bose",
+      "Dev Pillai",
+      "Rahul Bhat",
+      "Sneha Mishra"
+    ]
+  },
+  {
+    "question": "Who has GraphQL experience?",
+    "expected_names": [
+      "Kabir Mehta",
+      "Meera Rao",
+      "Ananya Nair",
+      "Vikram Gupta",
+      "Isha Singh",
+      "Arjun Das",
+      "Omar Shah"
+    ]
+  },
+  {
+    "question": "Which candidates have worked at Razorpay?",
+    "expected_names": [
+      "Ananya Nair",
+      "Zoya Chopra",
+      "Fatima Ali",
+      "Sneha Mishra"
+    ]
+  },
+  {
+    "question": "Who has worked at Swiggy?",
+    "expected_names": [
+      "Arjun Das"
+    ]
+  },
+  {
+    "question": "Which candidates know PyTorch?",
+    "expected_names": [
+      "Priya Reddy",
+      "Neha Joshi",
+      "Dev Pillai",
+      "Tara Menon",
+      "Nikhil Verma",
+      "Zoya Chopra"
+    ]
+  },
+  {
+    "question": "Who has Terraform experience?",
+    "expected_names": [
+      "Jay Kumar",
+      "Kavya Banerjee"
+    ]
+  },
+  {
+    "question": "Which candidates have 8 or more years of experience?",
+    "expected_names": [
+      "Aarav Sharma",
+      "Vikram Gupta",
+      "Arjun Das",
+      "Priya Reddy",
+      "Nikhil Verma",
+      "Riya Sen",
+      "Sneha Mishra"
+    ]
+  },
+  {
+    "question": "Who has PostgreSQL experience?",
+    "expected_names": [
+      "Meera Rao",
+      "Isha Singh",
+      "Arjun Das",
+      "Neha Joshi",
+      "Karan Bose"
+    ]
+  },
+  {
+    "question": "Which candidates know Snowflake?",
+    "expected_names": [
+      "Jay Kumar",
+      "Yash Desai"
+    ]
+  },
+  {
+    "question": "Who has built a payments API?",
+    "expected_names": [
+      "Diya Iyer",
+      "Rohan Kapoor",
+      "Arjun Das"
+    ]
+  },
+  {
+    "question": "Which candidates built a support copilot or RAG assistant?",
+    "expected_names": [
+      "Priya Reddy",
+      "Neha Joshi",
+      "Karan Bose",
+      "Dev Pillai",
+      "Tara Menon",
+      "Zoya Chopra"
+    ]
+  },
+  {
+    "question": "Who has an M.Tech degree?",
+    "expected_names": [
+      "Kabir Mehta",
+      "Ananya Nair",
+      "Manav Malhotra"
+    ]
+  },
+  {
+    "question": "Which candidates know Next.js?",
+    "expected_names": [
+      "Aditya Patel",
+      "Manav Malhotra"
+    ]
+  }
+]

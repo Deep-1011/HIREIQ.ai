@@ -14,12 +14,17 @@ const candidateSchema = new mongoose.Schema(
       size: { type: Number, required: true },
     },
     status: { type: String, enum: CANDIDATE_STATUSES, default: 'uploaded' },
-    parsed: {
-      skills: [String],
-      yearsExp: Number,
-      education: [String],
-      companies: [String],
+    // Output of the AI service's /parse-resume (schema lives in ai/app/schemas.py).
+    parsed: { type: mongoose.Schema.Types.Mixed, default: null },
+    text: { type: String, select: false },
+    pages: Number,
+    guardrails: {
+      injectionDetected: { type: Boolean, default: false },
+      matches: [String],
     },
+    indexedChunks: Number,
+    parsedAt: Date,
+    attempts: { type: Number, default: 0 },
     error: String,
     uploadedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
   },

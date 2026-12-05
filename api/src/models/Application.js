@@ -9,6 +9,11 @@ const applicationSchema = new mongoose.Schema(
     stage: { type: String, enum: STAGES, default: 'applied' },
     score: { type: Number, min: 0, max: 100 },
     scoreReasoning: String,
+    rank: Number,
+    skillsMatched: [String],
+    skillsMissing: [String],
+    experienceFit: String,
+    screenedAt: Date,
   },
   { timestamps: true },
 );

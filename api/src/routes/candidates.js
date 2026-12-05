@@ -5,6 +5,7 @@ import { Job } from '../models/Job.js';
 import { requireAuth } from '../middleware/auth.js';
 import { asyncHandler, HttpError } from '../middleware/errors.js';
 import { resumePath } from '../uploads.js';
+import { enqueueParse } from '../queue.js';
 
 const router = Router();
 router.use(requireAuth);
@@ -25,6 +26,17 @@ router.get(
   '/:id',
   asyncHandler(async (req, res) => {
     res.json({ candidate: await findVisibleCandidate(req) });
+  }),
+);
+
+router.post(
+  '/:id/reparse',
+  asyncHandler(async (req, res) => {
+    const candidate = await findVisibleCandidate(req);
+    if (candidate.status === 'parsing') throw new HttpError(409, 'Already parsing');
+    await Candidate.updateOne({ _id: candidate._id }, { status: 'uploaded', error: null });
+    await enqueueParse(candidate._id);
+    res.status(202).json({ ok: true });
   }),
 );
 
