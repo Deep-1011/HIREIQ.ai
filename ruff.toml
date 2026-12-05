@@ -3,3 +3,5 @@ target-version = "py312"
 [lint]
 select = ["E", "F", "I", "B", "UP"]
 ignore = ["E741", "B008", "B905", "UP047"]
+[lint.isort]
+known-first-party = ["app", "server", "common", "conftest"]

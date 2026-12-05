@@ -1,6 +1,7 @@
 import json
 
 import pytest
+
 from app import guardrails
 from app.parser import parse_pdf
 from app.pdf import PdfError, extract_text

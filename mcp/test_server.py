@@ -1,7 +1,8 @@
 import asyncio
 
-import server
 from fastmcp import Client
+
+import server
 
 
 def fake_api(method, path, **kw):

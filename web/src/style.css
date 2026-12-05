@@ -41,3 +41,36 @@ button.link { border: 0; background: none; padding: 0; color: var(--primary); }
 .dropzone.dragging { border-color: var(--primary); background: #eef; }
 .files { padding-left: 1.2rem; }
 .files li { margin: .25rem 0; }
+.small { font-size: .85rem; }
+h3, h4 { margin: .6rem 0 .3rem; }
+.tabs { display: flex; gap: .25rem; border-bottom: 1px solid var(--line); margin: 1rem 0; }
+.tabs button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; }
+.tabs button.active { border-bottom-color: var(--primary); color: var(--primary); font-weight: 600; }
+.split { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.split:has(.detail) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.table tbody tr { cursor: pointer; }
+.table tbody tr.active, .table tbody tr:hover { background: #f5f5ff; }
+.detail { margin: 0; align-self: start; position: sticky; top: 1rem; max-height: 85vh; overflow: auto; }
+.detail ul { padding-left: 1.1rem; }
+.badge.uploaded { background: #e0e7ff; } .badge.shortlisted { background: #dcfce7; } .badge.rejected { background: #fee2e2; }
+.chip.ok { background: #dcfce7; color: #166534; } .chip.miss { background: #fee2e2; color: #991b1b; }
+.chip.as-button { border: 0; cursor: pointer; margin: .3rem; }
+.chat-log { max-height: 55vh; overflow: auto; display: flex; flex-direction: column; gap: .75rem; margin: 1rem 0; }
+.msg { padding: .7rem .9rem; border-radius: 10px; max-width: 90%; }
+.msg.user { align-self: flex-end; background: var(--primary); color: #fff; }
+.msg.assistant { align-self: flex-start; background: #f4f4f6; }
+.answer { white-space: pre-wrap; margin: 0; }
+.cite { font-size: .72rem; padding: 0 .35rem; margin: 0 .1rem; border-radius: 4px; background: #e0e7ff; border: 0; color: #3730a3; vertical-align: super; }
+.source { margin: .5rem 0; padding: .5rem .75rem; background: #fff; border-left: 3px solid var(--primary); }
+.source pre { white-space: pre-wrap; font-family: inherit; font-size: .85rem; margin: .3rem 0 0; }
+.cursor { animation: blink 1s step-start infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.row input { flex: 1; }
+.score { display: inline-block; min-width: 2.5rem; text-align: center; font-weight: 700; padding: .2rem .4rem; border-radius: 6px;
+  background: color-mix(in srgb, #16a34a calc(var(--s) * 1%), #dc2626); color: #fff; }
+.decide { white-space: nowrap; }
+.decide button { padding: .3rem .6rem; margin-right: .3rem; }
+button.danger { background: #fee2e2; border-color: #fca5a5; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.tile { margin: 0 0 1rem; }
+.big { font-size: 1.6rem; font-weight: 700; }

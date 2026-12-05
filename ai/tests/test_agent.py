@@ -1,10 +1,11 @@
 import json
 
+from langgraph.checkpoint.memory import InMemorySaver
+
 from app.agent.graph import build_graph
 from app.agent.runner import ScreeningRunner
 from app.parser import parse_pdf
 from conftest import DATA
-from langgraph.checkpoint.memory import InMemorySaver
 
 EXPECTED = json.loads((DATA / "expected.json").read_text())
 TRUTH = json.loads((DATA / "screening_truth.json").read_text())

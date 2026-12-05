@@ -36,3 +36,19 @@ jobs:
       - run: ruff check ai mcp
       - run: cd ai && pytest -q
       - run: cd mcp && pytest -q
+
+  e2e:
+    # Builds every Docker image and runs the full flow with the offline (fake) LLM provider.
+    runs-on: ubuntu-latest
+    needs: [api, web, ai]
+    env: { LLM_PROVIDER: fake }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cp .env.example .env
+      - run: docker compose up --build -d --wait --wait-timeout 600 mongo redis qdrant ai api mcp web
+      - run: docker compose up -d worker
+      - run: node scripts/smoke.mjs
+      - if: failure()
+        run: docker compose logs --tail 200

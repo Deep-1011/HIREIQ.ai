@@ -15,6 +15,7 @@ function logout() {
     <nav>
       <RouterLink to="/jobs">Jobs</RouterLink>
       <RouterLink to="/jobs/new">Create job</RouterLink>
+      <RouterLink to="/usage">LLM usage</RouterLink>
     </nav>
     <div class="me">
       <span>{{ auth.user.name }} <small class="badge">{{ auth.user.role }}</small></span>

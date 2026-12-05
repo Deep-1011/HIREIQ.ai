@@ -4,6 +4,7 @@ import LoginView from './views/LoginView.vue';
 import JobsView from './views/JobsView.vue';
 import JobFormView from './views/JobFormView.vue';
 import JobDetailView from './views/JobDetailView.vue';
+import UsageView from './views/UsageView.vue';
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -14,6 +15,7 @@ export const router = createRouter({
     { path: '/jobs/new', name: 'job-new', component: JobFormView },
     { path: '/jobs/:id/edit', name: 'job-edit', component: JobFormView, props: true },
     { path: '/jobs/:id', name: 'job', component: JobDetailView, props: true },
+    { path: '/usage', name: 'usage', component: UsageView },
   ],
 });
 

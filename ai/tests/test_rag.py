@@ -1,10 +1,11 @@
 import json
 
+from fastapi.testclient import TestClient
+
 from app.main import app
 from app.parser import parse_pdf
 from app.rag.chunking import chunk_resume, split_sections
 from conftest import DATA
-from fastapi.testclient import TestClient
 
 client = TestClient(app)
 H = {"x-service-key": "test-key"}

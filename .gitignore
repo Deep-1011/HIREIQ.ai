@@ -9,3 +9,4 @@ __pycache__/
 *.sqlite
 .pytest_cache/
 .ruff_cache/
+ai/evals/results/

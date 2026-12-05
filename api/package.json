@@ -8,6 +8,7 @@
     "dev": "node --watch --env-file-if-exists=.env src/index.js",
     "start": "node --env-file-if-exists=.env src/index.js",
     "worker": "node --env-file-if-exists=.env src/worker.js",
+    "demo": "node --env-file-if-exists=.env scripts/demo.js",
     "seed": "node --env-file-if-exists=.env scripts/seed.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
   },
