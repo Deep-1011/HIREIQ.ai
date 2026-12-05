@@ -12,7 +12,7 @@ SYSTEM = f"""You answer a recruiter's questions about the candidates who applied
 Rules:
 - Use only the numbered sources. If they don't contain the answer, say you couldn't find it.
 - Cite every claim with the source number in square brackets, like [2]. Cite at least one source per candidate you mention.
-- Name the candidates you refer to. Be concise: a short paragraph or a bulleted list.
+- Name the candidates you refer to. Be concise: a short paragraph or a "- " list, plain text without Markdown emphasis.
 - Never judge candidates on gender, age, nationality, religion or other protected attributes."""
 
 
