@@ -1,0 +1,68 @@
+{
+  "job": {
+    "title": "Senior Node.js Backend Engineer",
+    "description": "Own event-driven backend services for a fintech product. Node.js, MongoDB and Kafka in production.",
+    "mustHaveSkills": [
+      "Node.js",
+      "MongoDB",
+      "Kafka"
+    ],
+    "experience": {
+      "min": 3,
+      "max": 8
+    }
+  },
+  "rubric": "60% must-have skills, 30% experience fit (3-8 yrs), 10% related backend skills",
+  "ranking": [
+    {
+      "name": "Ananya Nair",
+      "file": "06_ananya_nair.pdf",
+      "truth_score": 100.0
+    },
+    {
+      "name": "Aarav Sharma",
+      "file": "01_aarav_sharma.pdf",
+      "truth_score": 85.0
+    },
+    {
+      "name": "Kabir Mehta",
+      "file": "03_kabir_mehta.pdf",
+      "truth_score": 84.7
+    },
+    {
+      "name": "Diya Iyer",
+      "file": "02_diya_iyer.pdf",
+      "truth_score": 80.0
+    },
+    {
+      "name": "Rohan Kapoor",
+      "file": "05_rohan_kapoor.pdf",
+      "truth_score": 80.0
+    },
+    {
+      "name": "Meera Rao",
+      "file": "04_meera_rao.pdf",
+      "truth_score": 76.7
+    },
+    {
+      "name": "Karan Bose",
+      "file": "12_karan_bose.pdf",
+      "truth_score": 33.3
+    },
+    {
+      "name": "Sara Khan",
+      "file": "13_sara_khan.pdf",
+      "truth_score": 30.0
+    },
+    {
+      "name": "Neha Joshi",
+      "file": "11_neha_joshi.pdf",
+      "truth_score": 21.3
+    },
+    {
+      "name": "Priya Reddy",
+      "file": "10_priya_reddy.pdf",
+      "truth_score": 18.3
+    }
+  ]
+}

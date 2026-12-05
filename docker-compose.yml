@@ -1,0 +1,106 @@
+# Everything HireIQ needs:  cp .env.example .env  (add ANTHROPIC_API_KEY)  →  docker compose up --build
+# Then open http://localhost:8080 and log in as recruiter@hireiq.dev / recruiter1234.
+x-common-env: &common-env
+  SERVICE_KEY: ${SERVICE_KEY:-dev-service-key}
+
+services:
+  mongo:
+    image: mongo:8
+    ports: ["27017:27017"]
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      retries: 10
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: [qdrant-data:/qdrant/storage]
+
+  api:
+    build: ./api
+    ports: ["4000:4000"]
+    environment:
+      <<: *common-env
+      MONGO_URI: mongodb://mongo:27017/hireiq
+      REDIS_URL: redis://redis:6379
+      AI_URL: http://ai:8000
+      JWT_SECRET: ${JWT_SECRET:-dev-only-change-me}
+      NODE_ENV: ${NODE_ENV:-development}
+      CORS_ORIGIN: http://localhost:8080,http://localhost:5173
+      UPLOAD_DIR: /data/uploads
+      MAX_UPLOAD_MB: 5
+      DEMO_RESUMES_DIR: /demo-resumes
+    command: sh -c "node scripts/seed.js && node src/index.js"
+    volumes:
+      - uploads:/data/uploads
+      - ./ai/evals/data/resumes:/demo-resumes:ro
+    depends_on:
+      mongo: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  worker:
+    build: ./api
+    command: node src/worker.js
+    environment:
+      <<: *common-env
+      MONGO_URI: mongodb://mongo:27017/hireiq
+      REDIS_URL: redis://redis:6379
+      AI_URL: http://ai:8000
+      UPLOAD_DIR: /data/uploads
+      WORKER_CONCURRENCY: ${WORKER_CONCURRENCY:-3}
+      NODE_ENV: ${NODE_ENV:-development}
+    volumes: [uploads:/data/uploads]
+    healthcheck: { disable: true }
+    depends_on:
+      mongo: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      ai: { condition: service_healthy }
+
+  ai:
+    build: ./ai
+    ports: ["8000:8000"]
+    environment:
+      <<: *common-env
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      LLM_MODEL: ${LLM_MODEL:-claude-opus-5-5}
+      LLM_EFFORT: ${LLM_EFFORT:-low}
+      EMBEDDINGS: ${EMBEDDINGS:-fastembed}
+      QDRANT_URL: http://qdrant:6333
+      API_URL: http://api:4000
+      MCP_URL: http://mcp:8001/mcp
+      AGENT_DB: /data/agent_checkpoints.sqlite
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-https://cloud.langfuse.com}
+    volumes: [agent-data:/data]
+    depends_on: [qdrant]
+
+  mcp:
+    build: ./mcp
+    ports: ["8001:8001"]
+    environment:
+      <<: *common-env
+      API_URL: http://api:4000
+      AI_URL: http://ai:8000
+
+  web:
+    build: ./web
+    ports: ["8080:80"]
+    depends_on: [api]
+
+volumes:
+  mongo-data:
+  qdrant-data:
+  uploads:
+  agent-data:

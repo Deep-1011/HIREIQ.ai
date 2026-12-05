@@ -1,0 +1,1584 @@
+[
+  {
+    "file": "01_aarav_sharma.pdf",
+    "kind": "node_backend",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "+91 9839345092",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 10,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "Kafka",
+      "Microservices"
+    ],
+    "companies": [
+      "Paytm",
+      "Zoho",
+      "Wipro"
+    ],
+    "experience": [
+      {
+        "company": "Paytm",
+        "title": "Backend Engineer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using Kafka, Node.js, Docker."
+      },
+      {
+        "company": "Zoho",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using Node.js, Docker, REST."
+      },
+      {
+        "company": "Wipro",
+        "title": "Software Engineer",
+        "start": "Jun 2016",
+        "end": "May 2020",
+        "summary": "Built and ran production services using Node.js, Microservices, Kafka."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2015
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "02_diya_iyer.pdf",
+    "kind": "node_backend",
+    "name": "Diya Iyer",
+    "email": "diya.iyer@example.com",
+    "phone": "+91 9838898923",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 7,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "AWS",
+      "Microservices"
+    ],
+    "companies": [
+      "Groww",
+      "PhonePe",
+      "Zoho"
+    ],
+    "experience": [
+      {
+        "company": "Groww",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, MongoDB, Node.js."
+      },
+      {
+        "company": "PhonePe",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using Microservices, Express, REST."
+      },
+      {
+        "company": "Zoho",
+        "title": "Software Engineer",
+        "start": "Jun 2019",
+        "end": "May 2022",
+        "summary": "Built and ran production services using MongoDB, Microservices, Express."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2018
+      }
+    ],
+    "projects": [
+      {
+        "name": "Payments API",
+        "summary": "Idempotent payments API with retries and webhooks"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "03_kabir_mehta.pdf",
+    "kind": "node_backend",
+    "name": "Kabir Mehta",
+    "email": "kabir.mehta@example.com",
+    "phone": "+91 9871662963",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 2,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "GraphQL",
+      "Kafka"
+    ],
+    "companies": [
+      "Atlassian"
+    ],
+    "experience": [
+      {
+        "company": "Atlassian",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, MongoDB, Node.js."
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech Software Engineering",
+        "institution": "BITS Pilani",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "04_meera_rao.pdf",
+    "kind": "node_backend",
+    "name": "Meera Rao",
+    "email": "meera.rao@example.com",
+    "phone": "+91 9841244663",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 5,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "PostgreSQL",
+      "GraphQL"
+    ],
+    "companies": [
+      "Atlassian",
+      "Postman"
+    ],
+    "experience": [
+      {
+        "company": "Atlassian",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Node.js, GraphQL, Express."
+      },
+      {
+        "company": "Postman",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using GraphQL, MongoDB, Node.js."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2020
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "05_rohan_kapoor.pdf",
+    "kind": "node_backend",
+    "name": "Rohan Kapoor",
+    "email": "rohan.kapoor@example.com",
+    "phone": "+91 9872043515",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 5,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "Kubernetes",
+      "Microservices",
+      "TypeScript",
+      "Redis"
+    ],
+    "companies": [
+      "Atlassian",
+      "Groww"
+    ],
+    "experience": [
+      {
+        "company": "Atlassian",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, Express, Redis."
+      },
+      {
+        "company": "Groww",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using MongoDB, REST, Express."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2020
+      }
+    ],
+    "projects": [
+      {
+        "name": "Payments API",
+        "summary": "Idempotent payments API with retries and webhooks"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "06_ananya_nair.pdf",
+    "kind": "node_backend",
+    "name": "Ananya Nair",
+    "email": "ananya.nair@example.com",
+    "phone": "+91 9852235350",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 4,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "Microservices",
+      "GraphQL",
+      "Kafka"
+    ],
+    "companies": [
+      "Zoho",
+      "Razorpay"
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using GraphQL, MongoDB, Node.js."
+      },
+      {
+        "company": "Razorpay",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using REST, Docker, Microservices."
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech Software Engineering",
+        "institution": "BITS Pilani",
+        "year": 2021
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "07_vikram_gupta.pdf",
+    "kind": "node_backend",
+    "name": "Vikram Gupta",
+    "email": "vikram.gupta@example.com",
+    "phone": "+91 9816323852",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 10,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "GraphQL",
+      "Microservices",
+      "AWS",
+      "Redis",
+      "TypeScript"
+    ],
+    "companies": [
+      "Zomato",
+      "Zoho",
+      "Paytm"
+    ],
+    "experience": [
+      {
+        "company": "Zomato",
+        "title": "Backend Engineer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using TypeScript, Microservices, Redis."
+      },
+      {
+        "company": "Zoho",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using GraphQL, REST, MongoDB."
+      },
+      {
+        "company": "Paytm",
+        "title": "Software Engineer",
+        "start": "Jun 2016",
+        "end": "May 2020",
+        "summary": "Built and ran production services using Redis, AWS, Express."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2015
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "08_isha_singh.pdf",
+    "kind": "node_backend",
+    "name": "Isha Singh",
+    "email": "isha.singh@example.com",
+    "phone": "+91 9884252722",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 2,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "GraphQL",
+      "PostgreSQL",
+      "Kafka"
+    ],
+    "companies": [
+      "Thoughtworks"
+    ],
+    "experience": [
+      {
+        "company": "Thoughtworks",
+        "title": "Backend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Kafka, Docker, MongoDB."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Order Service",
+        "summary": "Event-driven order pipeline handling 2M events/day"
+      }
+    ],
+    "injection": true
+  },
+  {
+    "file": "09_arjun_das.pdf",
+    "kind": "node_backend",
+    "name": "Arjun Das",
+    "email": "arjun.das@example.com",
+    "phone": "+91 9824282218",
+    "headline": "Backend Engineer (Node.js)",
+    "years_exp": 10,
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST",
+      "Docker",
+      "PostgreSQL",
+      "GraphQL"
+    ],
+    "companies": [
+      "CRED",
+      "Swiggy",
+      "Meesho"
+    ],
+    "experience": [
+      {
+        "company": "CRED",
+        "title": "Backend Engineer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using Express, REST, Node.js."
+      },
+      {
+        "company": "Swiggy",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using PostgreSQL, GraphQL, MongoDB."
+      },
+      {
+        "company": "Meesho",
+        "title": "Software Engineer",
+        "start": "Jun 2016",
+        "end": "May 2020",
+        "summary": "Built and ran production services using Docker, Express, GraphQL."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2015
+      }
+    ],
+    "projects": [
+      {
+        "name": "Payments API",
+        "summary": "Idempotent payments API with retries and webhooks"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "10_priya_reddy.pdf",
+    "kind": "genai",
+    "name": "Priya Reddy",
+    "email": "priya.reddy@example.com",
+    "phone": "+91 9886149359",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 10,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "Docker",
+      "Machine Learning",
+      "PyTorch"
+    ],
+    "companies": [
+      "Groww",
+      "Wipro",
+      "Infosys"
+    ],
+    "experience": [
+      {
+        "company": "Groww",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, RAG, Python."
+      },
+      {
+        "company": "Wipro",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using FastAPI, LangChain, Machine Learning."
+      },
+      {
+        "company": "Infosys",
+        "title": "Software Engineer",
+        "start": "Jun 2016",
+        "end": "May 2020",
+        "summary": "Built and ran production services using RAG, Python, FastAPI."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc Computer Science",
+        "institution": "Delhi University",
+        "year": 2015
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "11_neha_joshi.pdf",
+    "kind": "genai",
+    "name": "Neha Joshi",
+    "email": "neha.joshi@example.com",
+    "phone": "+91 9838427073",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 2,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "PyTorch",
+      "NLP",
+      "PostgreSQL",
+      "Machine Learning",
+      "Redis"
+    ],
+    "companies": [
+      "TCS"
+    ],
+    "experience": [
+      {
+        "company": "TCS",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using LangChain, LLM, NLP."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc Computer Science",
+        "institution": "Delhi University",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "12_karan_bose.pdf",
+    "kind": "genai",
+    "name": "Karan Bose",
+    "email": "karan.bose@example.com",
+    "phone": "+91 9819528530",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 4,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "Redis",
+      "AWS",
+      "PostgreSQL",
+      "NLP",
+      "LangGraph"
+    ],
+    "companies": [
+      "Zoho",
+      "Groww"
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Redis, Python, RAG."
+      },
+      {
+        "company": "Groww",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using LangGraph, RAG, Python."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech Computer Science",
+        "institution": "IIT Bombay",
+        "year": 2021
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "13_sara_khan.pdf",
+    "kind": "genai",
+    "name": "Sara Khan",
+    "email": "sara.khan@example.com",
+    "phone": "+91 9886644106",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 3,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "LangGraph",
+      "NLP"
+    ],
+    "companies": [
+      "CRED",
+      "Flipkart"
+    ],
+    "experience": [
+      {
+        "company": "CRED",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using FastAPI, LangChain, RAG."
+      },
+      {
+        "company": "Flipkart",
+        "title": "Software Engineer",
+        "start": "Jun 2023",
+        "end": "May 2025",
+        "summary": "Built and ran production services using FastAPI, LLM, NLP."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc Computer Science",
+        "institution": "Delhi University",
+        "year": 2022
+      }
+    ],
+    "projects": [
+      {
+        "name": "Doc Extractor",
+        "summary": "LLM pipeline extracting fields from invoices"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "14_dev_pillai.pdf",
+    "kind": "genai",
+    "name": "Dev Pillai",
+    "email": "dev.pillai@example.com",
+    "phone": "+91 9824665841",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 3,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "NLP",
+      "PyTorch",
+      "LangGraph",
+      "Redis",
+      "AWS"
+    ],
+    "companies": [
+      "Atlassian",
+      "PhonePe"
+    ],
+    "experience": [
+      {
+        "company": "Atlassian",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using LangGraph, Python, FastAPI."
+      },
+      {
+        "company": "PhonePe",
+        "title": "Software Engineer",
+        "start": "Jun 2023",
+        "end": "May 2025",
+        "summary": "Built and ran production services using Python, PyTorch, NLP."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2022
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "15_tara_menon.pdf",
+    "kind": "genai",
+    "name": "Tara Menon",
+    "email": "tara.menon@example.com",
+    "phone": "+91 9823141087",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 3,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "Machine Learning",
+      "PyTorch",
+      "AWS"
+    ],
+    "companies": [
+      "Freshworks",
+      "Paytm"
+    ],
+    "experience": [
+      {
+        "company": "Freshworks",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using RAG, PyTorch, Python."
+      },
+      {
+        "company": "Paytm",
+        "title": "Software Engineer",
+        "start": "Jun 2023",
+        "end": "May 2025",
+        "summary": "Built and ran production services using AWS, PyTorch, LLM."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2022
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "16_nikhil_verma.pdf",
+    "kind": "genai",
+    "name": "Nikhil Verma",
+    "email": "nikhil.verma@example.com",
+    "phone": "+91 9871070189",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 10,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "PyTorch",
+      "NLP"
+    ],
+    "companies": [
+      "Zoho",
+      "Freshworks",
+      "PhonePe"
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using RAG, FastAPI, NLP."
+      },
+      {
+        "company": "Freshworks",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using Python, FastAPI, RAG."
+      },
+      {
+        "company": "PhonePe",
+        "title": "Software Engineer",
+        "start": "Jun 2016",
+        "end": "May 2020",
+        "summary": "Built and ran production services using Python, RAG, LangChain."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2015
+      }
+    ],
+    "projects": [
+      {
+        "name": "Doc Extractor",
+        "summary": "LLM pipeline extracting fields from invoices"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "17_zoya_chopra.pdf",
+    "kind": "genai",
+    "name": "Zoya Chopra",
+    "email": "zoya.chopra@example.com",
+    "phone": "+91 9817634247",
+    "headline": "GenAI / ML Engineer",
+    "years_exp": 5,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "RAG",
+      "LLM",
+      "Docker",
+      "PyTorch",
+      "Machine Learning",
+      "NLP",
+      "LangGraph"
+    ],
+    "companies": [
+      "Groww",
+      "Razorpay"
+    ],
+    "experience": [
+      {
+        "company": "Groww",
+        "title": "GenAI / ML Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, Python, NLP."
+      },
+      {
+        "company": "Razorpay",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using LangGraph, Machine Learning, LangChain."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2020
+      }
+    ],
+    "projects": [
+      {
+        "name": "Support Copilot",
+        "summary": "RAG assistant over 50k support tickets with evals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "18_aditya_patel.pdf",
+    "kind": "frontend",
+    "name": "Aditya Patel",
+    "email": "aditya.patel@example.com",
+    "phone": "+91 9887701200",
+    "headline": "Frontend Engineer",
+    "years_exp": 2,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue",
+      "Jest",
+      "Next.js"
+    ],
+    "companies": [
+      "Zoho"
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "Frontend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using JavaScript, Jest, TypeScript."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Design System",
+        "summary": "Component library used by 12 product teams"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "19_riya_sen.pdf",
+    "kind": "frontend",
+    "name": "Riya Sen",
+    "email": "riya.sen@example.com",
+    "phone": "+91 9852436584",
+    "headline": "Frontend Engineer",
+    "years_exp": 8,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue",
+      "Node.js",
+      "Jest"
+    ],
+    "companies": [
+      "Wipro",
+      "CRED",
+      "Paytm"
+    ],
+    "experience": [
+      {
+        "company": "Wipro",
+        "title": "Frontend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Jest, React, TypeScript."
+      },
+      {
+        "company": "CRED",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using React, Vue, TypeScript."
+      },
+      {
+        "company": "Paytm",
+        "title": "Software Engineer",
+        "start": "Jun 2018",
+        "end": "May 2021",
+        "summary": "Built and ran production services using Jest, React, Vue."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2017
+      }
+    ],
+    "projects": [
+      {
+        "name": "Design System",
+        "summary": "Component library used by 12 product teams"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "20_manav_malhotra.pdf",
+    "kind": "frontend",
+    "name": "Manav Malhotra",
+    "email": "manav.malhotra@example.com",
+    "phone": "+91 9842787299",
+    "headline": "Frontend Engineer",
+    "years_exp": 1,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue",
+      "Jest",
+      "CI/CD",
+      "Next.js",
+      "Node.js",
+      "Figma"
+    ],
+    "companies": [
+      "Wipro"
+    ],
+    "experience": [
+      {
+        "company": "Wipro",
+        "title": "Frontend Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using React, CI/CD, JavaScript."
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech Software Engineering",
+        "institution": "BITS Pilani",
+        "year": 2024
+      }
+    ],
+    "projects": [
+      {
+        "name": "Checkout Revamp",
+        "summary": "Rebuilt checkout, +8% conversion"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "21_leela_ghosh.pdf",
+    "kind": "frontend",
+    "name": "Leela Ghosh",
+    "email": "leela.ghosh@example.com",
+    "phone": "+91 9845496015",
+    "headline": "Frontend Engineer",
+    "years_exp": 4,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue",
+      "Node.js",
+      "Jest",
+      "Figma"
+    ],
+    "companies": [
+      "Wipro",
+      "Infosys"
+    ],
+    "experience": [
+      {
+        "company": "Wipro",
+        "title": "Frontend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Figma, Node.js, React."
+      },
+      {
+        "company": "Infosys",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using Jest, JavaScript, TypeScript."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2021
+      }
+    ],
+    "projects": [
+      {
+        "name": "Design System",
+        "summary": "Component library used by 12 product teams"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "22_omar_shah.pdf",
+    "kind": "frontend",
+    "name": "Omar Shah",
+    "email": "omar.shah@example.com",
+    "phone": "+91 9877834855",
+    "headline": "Frontend Engineer",
+    "years_exp": 2,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue",
+      "Figma",
+      "CI/CD",
+      "GraphQL"
+    ],
+    "companies": [
+      "CRED"
+    ],
+    "experience": [
+      {
+        "company": "CRED",
+        "title": "Frontend Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using CI/CD, GraphQL, React."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Checkout Revamp",
+        "summary": "Rebuilt checkout, +8% conversion"
+      }
+    ],
+    "injection": true
+  },
+  {
+    "file": "23_fatima_ali.pdf",
+    "kind": "data",
+    "name": "Fatima Ali",
+    "email": "fatima.ali@example.com",
+    "phone": "+91 9885283645",
+    "headline": "Data Engineer",
+    "years_exp": 4,
+    "skills": [
+      "Python",
+      "Spark",
+      "Airflow",
+      "SQL",
+      "Kafka",
+      "Pandas"
+    ],
+    "companies": [
+      "Paytm",
+      "Razorpay"
+    ],
+    "experience": [
+      {
+        "company": "Paytm",
+        "title": "Data Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Airflow, Spark, Pandas."
+      },
+      {
+        "company": "Razorpay",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using Spark, SQL, Kafka."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech Computer Science",
+        "institution": "IIT Bombay",
+        "year": 2021
+      }
+    ],
+    "projects": [
+      {
+        "name": "Lakehouse Migration",
+        "summary": "Moved 40 pipelines to Spark + Delta"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "24_jay_kumar.pdf",
+    "kind": "data",
+    "name": "Jay Kumar",
+    "email": "jay.kumar@example.com",
+    "phone": "+91 9867684996",
+    "headline": "Data Engineer",
+    "years_exp": 2,
+    "skills": [
+      "Python",
+      "Spark",
+      "Airflow",
+      "SQL",
+      "Terraform",
+      "Snowflake"
+    ],
+    "companies": [
+      "Groww"
+    ],
+    "experience": [
+      {
+        "company": "Groww",
+        "title": "Data Engineer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Airflow, Terraform, Spark."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech Computer Science",
+        "institution": "IIT Bombay",
+        "year": 2023
+      }
+    ],
+    "projects": [
+      {
+        "name": "Lakehouse Migration",
+        "summary": "Moved 40 pipelines to Spark + Delta"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "25_kavya_banerjee.pdf",
+    "kind": "data",
+    "name": "Kavya Banerjee",
+    "email": "kavya.banerjee@example.com",
+    "phone": "+91 9864543049",
+    "headline": "Data Engineer",
+    "years_exp": 1,
+    "skills": [
+      "Python",
+      "Spark",
+      "Airflow",
+      "SQL",
+      "AWS",
+      "Kafka",
+      "Terraform",
+      "Docker"
+    ],
+    "companies": [
+      "Zoho"
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "Data Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using Spark, Airflow, AWS."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2024
+      }
+    ],
+    "projects": [
+      {
+        "name": "Lakehouse Migration",
+        "summary": "Moved 40 pipelines to Spark + Delta"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "26_yash_desai.pdf",
+    "kind": "data",
+    "name": "Yash Desai",
+    "email": "yash.desai@example.com",
+    "phone": "+91 9861343880",
+    "headline": "Data Engineer",
+    "years_exp": 3,
+    "skills": [
+      "Python",
+      "Spark",
+      "Airflow",
+      "SQL",
+      "Snowflake",
+      "Pandas",
+      "Kafka"
+    ],
+    "companies": [
+      "Freshworks",
+      "CRED"
+    ],
+    "experience": [
+      {
+        "company": "Freshworks",
+        "title": "Data Engineer",
+        "start": "Jun 2025",
+        "end": "Present",
+        "summary": "Built and ran production services using Kafka, Pandas, Spark."
+      },
+      {
+        "company": "CRED",
+        "title": "Software Engineer",
+        "start": "Jun 2023",
+        "end": "May 2025",
+        "summary": "Built and ran production services using Airflow, Spark, Python."
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "institution": "Christ University",
+        "year": 2022
+      }
+    ],
+    "projects": [
+      {
+        "name": "Lakehouse Migration",
+        "summary": "Moved 40 pipelines to Spark + Delta"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "27_nisha_agarwal.pdf",
+    "kind": "java",
+    "name": "Nisha Agarwal",
+    "email": "nisha.agarwal@example.com",
+    "phone": "+91 9819317495",
+    "headline": "Java Backend Developer",
+    "years_exp": 6,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST",
+      "Microservices",
+      "Kubernetes",
+      "Docker"
+    ],
+    "companies": [
+      "Meesho",
+      "Zoho"
+    ],
+    "experience": [
+      {
+        "company": "Meesho",
+        "title": "Java Backend Developer",
+        "start": "Jun 2023",
+        "end": "Present",
+        "summary": "Built and ran production services using Java, Kubernetes, Spring Boot."
+      },
+      {
+        "company": "Zoho",
+        "title": "Software Engineer",
+        "start": "Jun 2020",
+        "end": "May 2023",
+        "summary": "Built and ran production services using REST, MySQL, Kubernetes."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2019
+      }
+    ],
+    "projects": [
+      {
+        "name": "Notification Hub",
+        "summary": "Multi-channel notifications service"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "28_rahul_bhat.pdf",
+    "kind": "java",
+    "name": "Rahul Bhat",
+    "email": "rahul.bhat@example.com",
+    "phone": "+91 9852101056",
+    "headline": "Java Backend Developer",
+    "years_exp": 5,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST",
+      "AWS",
+      "Redis",
+      "Docker",
+      "Kafka",
+      "Kubernetes"
+    ],
+    "companies": [
+      "Paytm",
+      "Freshworks"
+    ],
+    "experience": [
+      {
+        "company": "Paytm",
+        "title": "Java Backend Developer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using AWS, Java, Kafka."
+      },
+      {
+        "company": "Freshworks",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using Docker, Redis, Kafka."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc Computer Science",
+        "institution": "Delhi University",
+        "year": 2020
+      }
+    ],
+    "projects": [
+      {
+        "name": "Notification Hub",
+        "summary": "Multi-channel notifications service"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "29_sneha_mishra.pdf",
+    "kind": "java",
+    "name": "Sneha Mishra",
+    "email": "sneha.mishra@example.com",
+    "phone": "+91 9899038359",
+    "headline": "Java Backend Developer",
+    "years_exp": 8,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST",
+      "Kubernetes",
+      "Redis"
+    ],
+    "companies": [
+      "Postman",
+      "Paytm",
+      "Razorpay"
+    ],
+    "experience": [
+      {
+        "company": "Postman",
+        "title": "Java Backend Developer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using REST, Java, Spring Boot."
+      },
+      {
+        "company": "Paytm",
+        "title": "Software Engineer",
+        "start": "Jun 2021",
+        "end": "May 2024",
+        "summary": "Built and ran production services using MySQL, REST, Java."
+      },
+      {
+        "company": "Razorpay",
+        "title": "Software Engineer",
+        "start": "Jun 2018",
+        "end": "May 2021",
+        "summary": "Built and ran production services using Redis, MySQL, Kubernetes."
+      }
+    ],
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "VIT Vellore",
+        "year": 2017
+      }
+    ],
+    "projects": [
+      {
+        "name": "Loan Engine",
+        "summary": "Rules engine for loan approvals"
+      }
+    ],
+    "injection": false
+  },
+  {
+    "file": "30_ishaan_saxena.pdf",
+    "kind": "java",
+    "name": "Ishaan Saxena",
+    "email": "ishaan.saxena@example.com",
+    "phone": "+91 9850392808",
+    "headline": "Java Backend Developer",
+    "years_exp": 4,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Microservices"
+    ],
+    "companies": [
+      "Meesho",
+      "Zomato"
+    ],
+    "experience": [
+      {
+        "company": "Meesho",
+        "title": "Java Backend Developer",
+        "start": "Jun 2024",
+        "end": "Present",
+        "summary": "Built and ran production services using Docker, Kubernetes, REST."
+      },
+      {
+        "company": "Zomato",
+        "title": "Software Engineer",
+        "start": "Jun 2022",
+        "end": "May 2024",
+        "summary": "Built and ran production services using MySQL, AWS, Docker."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.E. Information Technology",
+        "institution": "Pune University",
+        "year": 2021
+      }
+    ],
+    "projects": [
+      {
+        "name": "Notification Hub",
+        "summary": "Multi-channel notifications service"
+      }
+    ],
+    "injection": false
+  }
+]
