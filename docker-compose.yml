@@ -1,0 +1,29 @@
+# Week 1: `docker compose up -d mongo` is all you need for local dev.
+# `docker compose up` runs everything (full Docker polish is week 5).
+services:
+  mongo:
+    image: mongo:8
+    ports: ["27017:27017"]
+    volumes: [mongo-data:/data/db]
+
+  api:
+    build: ./api
+    profiles: [full]
+    ports: ["4000:4000"]
+    environment:
+      MONGO_URI: mongodb://mongo:27017/hireiq
+      JWT_SECRET: ${JWT_SECRET:-dev-only-change-me}
+      NODE_ENV: development
+      CORS_ORIGIN: http://localhost:5173
+      UPLOAD_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on: [mongo]
+
+  ai:
+    build: ./ai
+    profiles: [full]
+    ports: ["8000:8000"]
+
+volumes:
+  mongo-data:
+  uploads:
